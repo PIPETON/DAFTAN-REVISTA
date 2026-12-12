@@ -1,0 +1,1 @@
+Sube index.html y la carpeta assets a la raíz de tu repositorio. Settings > Pages > Deploy from a branch > main / root. Las fotos se optimizaron en WebP. Los nombres de líneas son propuestas. No hay carrito ni pagos integrados; pedidos por WhatsApp.
